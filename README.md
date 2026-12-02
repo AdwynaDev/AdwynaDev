@@ -1,10 +1,7 @@
+
 <div align="center">
 
-<img src="https://github.com/AdwynaDev.png" width="150" alt="AdwynaDev logo"/>
-
-# AdwynaDev
-
-### LEARN · BUILD · CREATE
+<img src="./Bann.jpg" width="100%" alt="AdwynaDev - Midnight Sakura"/>
 
 *Self-taught developer in progress*
 
